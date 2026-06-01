@@ -1,0 +1,395 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global}
+    \entry{BSI_Mirai}{online}{}
+      \name{author}{1}{}{%
+        {{hash=c61cd4100327b033030a8fe0fadc5c54}{%
+           family={{Bundesamt für Sicherheit in der Informationstechnik}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Bundesamt für Sicherheit in der Informationstechnik (BSI)}%
+      }
+      \strng{namehash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{fullhash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{bibnamehash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{authorbibnamehash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{authornamehash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{authorfullhash}{c61cd4100327b033030a8fe0fadc5c54}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Mirai}
+      \field{urlday}{30}
+      \field{urlmonth}{5}
+      \field{urlyear}{2026}
+      \field{year}{n.d.}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Cyber-Sicherheitslage/Methoden-der-Cyber-Kriminalitaet/Botnetze/Steckbriefe-aktueller-Botnetze/Steckbriefe/Mirai/Mirai.html
+      \endverb
+      \verb{url}
+      \verb https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Cyber-Sicherheitslage/Methoden-der-Cyber-Kriminalitaet/Botnetze/Steckbriefe-aktueller-Botnetze/Steckbriefe/Mirai/Mirai.html
+      \endverb
+    \endentry
+    \entry{statistically_dissection}{inproceedings}{}
+      \name{author}{1}{}{%
+        {{hash=fd07f3573a40f8a7cdc7cd940415aaa0}{%
+           family={Anwar},
+           familyi={A\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{fd07f3573a40f8a7cdc7cd940415aaa0}
+      \strng{fullhash}{fd07f3573a40f8a7cdc7cd940415aaa0}
+      \strng{bibnamehash}{fd07f3573a40f8a7cdc7cd940415aaa0}
+      \strng{authorbibnamehash}{fd07f3573a40f8a7cdc7cd940415aaa0}
+      \strng{authornamehash}{fd07f3573a40f8a7cdc7cd940415aaa0}
+      \strng{authorfullhash}{fd07f3573a40f8a7cdc7cd940415aaa0}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Lecture Notes in Computer Science}
+      \field{title}{Statically Dissecting Internet of Things Malware: Analysis, Characterization, and Detection}
+      \field{urlday}{30}
+      \field{urlmonth}{5}
+      \field{urlyear}{2026}
+      \field{year}{2020}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.1007/978-3-030-61078-4_25
+      \endverb
+      \verb{urlraw}
+      \verb https://par.nsf.gov/biblio/10318797-statically-dissecting-internet-things-malware-analysis-characterization-detection
+      \endverb
+      \verb{url}
+      \verb https://par.nsf.gov/biblio/10318797-statically-dissecting-internet-things-malware-analysis-characterization-detection
+      \endverb
+    \endentry
+    \entry{VirusTotal2026}{online}{}
+      \name{author}{1}{}{%
+        {{hash=f8b4c98d549aef5d1d4d6283c8ce98e1}{%
+           family={{VirusTotal}},
+           familyi={V\bibinitperiod}}}%
+      }
+      \strng{namehash}{f8b4c98d549aef5d1d4d6283c8ce98e1}
+      \strng{fullhash}{f8b4c98d549aef5d1d4d6283c8ce98e1}
+      \strng{bibnamehash}{f8b4c98d549aef5d1d4d6283c8ce98e1}
+      \strng{authorbibnamehash}{f8b4c98d549aef5d1d4d6283c8ce98e1}
+      \strng{authornamehash}{f8b4c98d549aef5d1d4d6283c8ce98e1}
+      \strng{authorfullhash}{f8b4c98d549aef5d1d4d6283c8ce98e1}
+      \field{extraname}{1}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Online file and URL analysis service by Google Security Operations}
+      \field{title}{VirusTotal Online Malware Analysis Platform (Upload Page)}
+      \field{urlday}{30}
+      \field{urlmonth}{5}
+      \field{urlyear}{2026}
+      \field{year}{n.d.}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.virustotal.com/gui/home/upload
+      \endverb
+      \verb{url}
+      \verb https://www.virustotal.com/gui/home/upload
+      \endverb
+    \endentry
+    \entry{CostinZaddach2018}{inproceedings}{}
+      \name{author}{2}{}{%
+        {{hash=82458be578fb97b8dafd9d3597d8dac7}{%
+           family={Costin},
+           familyi={C\bibinitperiod},
+           given={Andrei},
+           giveni={A\bibinitperiod}}}%
+        {{hash=993fa9d8d19410d8b37488e039c622a2}{%
+           family={Zaddach},
+           familyi={Z\bibinitperiod},
+           given={Jonas},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Black Hat}%
+      }
+      \strng{namehash}{adb2b4d93aeb1d4131629e39fc3aa249}
+      \strng{fullhash}{adb2b4d93aeb1d4131629e39fc3aa249}
+      \strng{bibnamehash}{adb2b4d93aeb1d4131629e39fc3aa249}
+      \strng{authorbibnamehash}{adb2b4d93aeb1d4131629e39fc3aa249}
+      \strng{authornamehash}{adb2b4d93aeb1d4131629e39fc3aa249}
+      \strng{authorfullhash}{adb2b4d93aeb1d4131629e39fc3aa249}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Black Hat USA 2018}
+      \field{title}{IoT Malware: Comprehensive Survey, Analysis Framework and Case Studies}
+      \field{urlday}{30}
+      \field{urlmonth}{5}
+      \field{urlyear}{2026}
+      \field{year}{2018}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://i.blackhat.com/us-18/Thu-August-9/us-18-Costin-Zaddach-IoT-Malware-Comprehensive-Survey-Analysis-Framework-and-Case-Studies-wp.pdf
+      \endverb
+      \verb{url}
+      \verb https://i.blackhat.com/us-18/Thu-August-9/us-18-Costin-Zaddach-IoT-Malware-Comprehensive-Survey-Analysis-Framework-and-Case-Studies-wp.pdf
+      \endverb
+    \endentry
+    \entry{howvirustotal_works}{online}{}
+      \name{author}{1}{}{%
+        {{hash=f8b4c98d549aef5d1d4d6283c8ce98e1}{%
+           family={{VirusTotal}},
+           familyi={V\bibinitperiod}}}%
+      }
+      \strng{namehash}{f8b4c98d549aef5d1d4d6283c8ce98e1}
+      \strng{fullhash}{f8b4c98d549aef5d1d4d6283c8ce98e1}
+      \strng{bibnamehash}{f8b4c98d549aef5d1d4d6283c8ce98e1}
+      \strng{authorbibnamehash}{f8b4c98d549aef5d1d4d6283c8ce98e1}
+      \strng{authornamehash}{f8b4c98d549aef5d1d4d6283c8ce98e1}
+      \strng{authorfullhash}{f8b4c98d549aef5d1d4d6283c8ce98e1}
+      \field{extraname}{2}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Online file and URL analysis service by Google Security Operations}
+      \field{title}{VirusTotal Online Malware Analysis}
+      \field{urlday}{30}
+      \field{urlmonth}{5}
+      \field{urlyear}{2026}
+      \field{year}{n.d.}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://docs.virustotal.com/docs/how-it-works
+      \endverb
+      \verb{url}
+      \verb https://docs.virustotal.com/docs/how-it-works
+      \endverb
+    \endentry
+    \entry{overview_malware_analysis}{article}{}
+      \name{author}{3}{}{%
+        {{hash=3c6c41e77dce1b3966ba88bf6647ee5c}{%
+           family={Kumar},
+           familyi={K\bibinitperiod},
+           given={Sumit},
+           giveni={S\bibinitperiod}}}%
+        {{hash=5a1ef6f4cf49a94d0a6d2224ed76b588}{%
+           family={Ahlawat},
+           familyi={A\bibinitperiod},
+           given={Prachi},
+           giveni={P\bibinitperiod}}}%
+        {{hash=8397c16d2e094e1c183061dab4cd4329}{%
+           family={Sahni},
+           familyi={S\bibinitperiod},
+           given={Jyoti},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Wiley}%
+      }
+      \strng{namehash}{b76f2230e3a596d831c4ee5d51b80912}
+      \strng{fullhash}{b76f2230e3a596d831c4ee5d51b80912}
+      \strng{bibnamehash}{b76f2230e3a596d831c4ee5d51b80912}
+      \strng{authorbibnamehash}{b76f2230e3a596d831c4ee5d51b80912}
+      \strng{authornamehash}{b76f2230e3a596d831c4ee5d51b80912}
+      \strng{authorfullhash}{b76f2230e3a596d831c4ee5d51b80912}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Security and Privacy}
+      \field{title}{IoT Malware Detection Using Static and Dynamic Analysis Techniques: A Systematic Literature Review}
+      \field{year}{2024}
+      \verb{doi}
+      \verb 10.1002/spy2.444
+      \endverb
+      \keyw{malware analysis,IoT security,static analysis,dynamic analysis,systematic literature review}
+    \endentry
+    \entry{CVE2026}{online}{}
+      \name{author}{1}{}{%
+        {{hash=0a9d75700f749563129a3269da2e8770}{%
+           family={{CVE Program}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {The MITRE Corporation}%
+      }
+      \strng{namehash}{0a9d75700f749563129a3269da2e8770}
+      \strng{fullhash}{0a9d75700f749563129a3269da2e8770}
+      \strng{bibnamehash}{0a9d75700f749563129a3269da2e8770}
+      \strng{authorbibnamehash}{0a9d75700f749563129a3269da2e8770}
+      \strng{authornamehash}{0a9d75700f749563129a3269da2e8770}
+      \strng{authorfullhash}{0a9d75700f749563129a3269da2e8770}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accessed: 2026-05-30}
+      \field{title}{Common Vulnerabilities and Exposures (CVE)}
+      \field{urlday}{30}
+      \field{urlmonth}{5}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.cve.org/
+      \endverb
+      \verb{url}
+      \verb https://www.cve.org/
+      \endverb
+    \endentry
+    \entry{CVE_SCORE}{online}{}
+      \name{author}{1}{}{%
+        {{hash=0a9d75700f749563129a3269da2e8770}{%
+           family={{CVE Program}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {The MITRE Corporation}%
+      }
+      \strng{namehash}{0a9d75700f749563129a3269da2e8770}
+      \strng{fullhash}{0a9d75700f749563129a3269da2e8770}
+      \strng{bibnamehash}{0a9d75700f749563129a3269da2e8770}
+      \strng{authorbibnamehash}{0a9d75700f749563129a3269da2e8770}
+      \strng{authornamehash}{0a9d75700f749563129a3269da2e8770}
+      \strng{authorfullhash}{0a9d75700f749563129a3269da2e8770}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accessed: 2026-05-30}
+      \field{title}{Common Vulnerabilities and Exposures (CVE)}
+      \field{urlday}{30}
+      \field{urlmonth}{5}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.cve.org/About/RelatedEfforts
+      \endverb
+      \verb{url}
+      \verb https://www.cve.org/About/RelatedEfforts
+      \endverb
+    \endentry
+    \entry{defensive_mechanisms}{article}{}
+      \name{author}{5}{}{%
+        {{hash=be1d6830ea921c773bde2537f9cef38d}{%
+           family={Abdel-Basset},
+           familyi={A\bibinithyphendelim B\bibinitperiod},
+           given={Mohamed},
+           giveni={M\bibinitperiod}}}%
+        {{hash=dbd1a7271ed3e37bdeffd5629895bbc1}{%
+           family={El-Shahat},
+           familyi={E\bibinithyphendelim S\bibinitperiod},
+           given={Dalia},
+           giveni={D\bibinitperiod}}}%
+        {{hash=7cb6ffb56069e2d3e3c9c807318ee433}{%
+           family={Elhoseny},
+           familyi={E\bibinitperiod},
+           given={Mohamed},
+           giveni={M\bibinitperiod}}}%
+        {{hash=e3bcc5681c08e460ec4871fb67366835}{%
+           family={Abouhawwash},
+           familyi={A\bibinitperiod},
+           given={Mohamed},
+           giveni={M\bibinitperiod}}}%
+        {{hash=ab782be38c83b86f397590b4c466b6db}{%
+           family={Nam},
+           familyi={N\bibinitperiod},
+           given={Yung-Cheol},
+           giveni={Y\bibinithyphendelim C\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {MDPI}%
+      }
+      \strng{namehash}{d118f85a277f48113438f5ee93603e01}
+      \strng{fullhash}{1e5d8bb6c98e85ad1708c39588aa2d46}
+      \strng{bibnamehash}{1e5d8bb6c98e85ad1708c39588aa2d46}
+      \strng{authorbibnamehash}{1e5d8bb6c98e85ad1708c39588aa2d46}
+      \strng{authornamehash}{d118f85a277f48113438f5ee93603e01}
+      \strng{authorfullhash}{1e5d8bb6c98e85ad1708c39588aa2d46}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{2079-9292}
+      \field{journaltitle}{Electronics}
+      \field{number}{15}
+      \field{title}{IoT Malware Detection Based on Hybrid Static and Dynamic Analysis Techniques}
+      \field{volume}{11}
+      \field{year}{2022}
+      \field{pages}{2354}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/electronics11152354
+      \endverb
+    \endentry
+    \entry{backdoors}{article}{}
+      \name{author}{2}{}{%
+        {{hash=fc3a447f6a918c30b2055065ceadb3cf}{%
+           family={Hashemi},
+           familyi={H\bibinitperiod},
+           given={Soheil},
+           giveni={S\bibinitperiod}}}%
+        {{hash=308e136b81ab1d0ccd43040cab682e30}{%
+           family={Zarei},
+           familyi={Z\bibinitperiod},
+           given={Mani},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{19d337f2443c8134b0a996e7ad319361}
+      \strng{fullhash}{19d337f2443c8134b0a996e7ad319361}
+      \strng{bibnamehash}{19d337f2443c8134b0a996e7ad319361}
+      \strng{authorbibnamehash}{19d337f2443c8134b0a996e7ad319361}
+      \strng{authornamehash}{19d337f2443c8134b0a996e7ad319361}
+      \strng{authorfullhash}{19d337f2443c8134b0a996e7ad319361}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Transactions on Emerging Telecommunications Technologies}
+      \field{number}{2}
+      \field{title}{Internet of Things backdoors: Resource management issues, security challenges, and detection methods}
+      \field{volume}{32}
+      \field{year}{2020}
+      \verb{doi}
+      \verb 10.1002/ett.4142
+      \endverb
+      \verb{urlraw}
+      \verb https://onlinelibrary.wiley.com/doi/10.1002/ett.4142
+      \endverb
+      \verb{url}
+      \verb https://onlinelibrary.wiley.com/doi/10.1002/ett.4142
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

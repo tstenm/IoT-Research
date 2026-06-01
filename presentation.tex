@@ -1,0 +1,75 @@
+\documentclass{beamer}
+
+\usetheme{Madrid}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+
+\title{IoT Malware: Analysis and Defense Mechanisms}
+\author{Tobias Steinkemper}
+\date{\today}
+
+\begin{document}
+
+% ---------------- TITLE ----------------
+\frame{\titlepage}
+
+% ---------------- SLIDE 1: INTRODUCTION ----------------
+\begin{frame}{Introduction}
+\begin{itemize}
+    \item Internet of Things Devices (IoT-Devices) are everywhere in our society (Security cameras, smart fridges, washing machines, routers ...).
+    \item The security of such devices is often flawed.
+    \item Attackers exploit the (weak) security measures and infect a large number of such devices. If hacked devices, also called Zombies, are combined to pursue certain tasks, directed by an attacker, this is called a botnet. 
+\end{itemize}
+
+\vspace{0.5cm}
+
+\end{frame}
+
+% ---------------- SLIDE 2: MOTIVATION ----------------
+\begin{frame}{Motivation}
+\begin{itemize}
+    \item In 2025 more than 820,000 IoT hacking attemps where performed every day, thus the problem is present.
+     \item The top attack vector is credential guessing, because many vendors ship their devices with default credentials, that can be exploited by attackers. This shows how easy it can be in certain cases to exploit IoT devices.  
+    \item They enable Distributed Denial-of-Service (DDoS) attacks. A DDOS attack is a coordinated effort of many devices to float a service with requests with the intend to making it unavaible
+    \item Example: Mirai botnet caused major internet outages.
+   
+\end{itemize}
+
+\vspace{0.5cm}
+
+
+\end{frame}
+
+
+\begin{frame}{Schedule towards final submission}
+\begin{itemize}
+    \item March 6th -- March 21st: Write the introduction, general information (typical IoT attack surface, botnets), mitigation techniques, and everything else in scope. While doing this, reevaluate my focus. 
+    \item March 21st -- June 1st: Write in-depth part and evaluation. 
+    \item June 1st -- June 15th: Add more depth, reevaluate decisions. 
+    \item June 15th -- July 1st: Final phase in which I refine the written part and sharpen the edges. Create presentation based on my report. 
+\end{itemize}
+\end{frame}
+ 
+
+\begin{frame}{Open questions}
+\begin{itemize}
+    \item Is my geopolitically motivated focus okay for a scientific report?
+    \item Should I rather focus on traditional attack vectors that I am more familiar with, or set a more recent focus such as how AI is influencing botnets? Esspecially since many modern papers often involve ai. 
+\end{itemize}
+    
+\end{frame}
+
+
+
+\begin{frame}{References}
+\begin{itemize}
+    \item \url{https://www.computer.org/csdl/magazine/co/2017/02/mco2017020076/13rRUxZRbvu}
+    \item \url{https://www.dexpose.io/iot-hacking-statistics/}
+    \item \url{https://www.computer.org/csdl/magazine/co/2017/07/mco2017070080/13rRUyg2jLN}
+\end{itemize}
+
+
+
+    
+\end{frame}
+\end{document}

@@ -1,0 +1,269 @@
+\documentclass[11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{geometry}
+\usepackage{hyperref}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage[
+    backend=biber,
+    style=ieee
+]{biblatex}
+
+\addbibresource{literatur.bib}
+
+\geometry{margin=1in}
+
+\title{IoT Malware: Analysis and Defense Mechanisms}
+\author{Tobias Steinkemper}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+\section{Introduction}
+
+
+
+
+
+
+
+\subsection{Motivation}
+Malware is an abbreviation for "Malicious Software". As the name implies the software is distributed with the intend to cause harm in various ways. In most cases the software is either masked as useful software or the user is not even aware of the presence of the malware on their system. Malware is often used to spy on data, hijack devices to do tasks orchestrated by the distributer of the malware, or to get a ransom by encrpyting the data.
+
+ In 2025 there were roughly 21.1 billion Internet of Things (IoT) devices in the world and all of them are potential victims of malware. Even tho IoT Devices lack computing power, and sometimes even an full operating system. Compromised IoT-Devices are often combined into so called Botnets. 
+One famous attack was performed by a botnet with the name Mirai. The attackers scan the internet permanently for vulnerable IoT-Devices. It just exploits the fact, that many IoT-Devices are secured via default credential pairs or no credential pairs at all. The devices can then be controlled remotely and thus being part of a botnet. Mirai was used to perform DDoS attacks.
+In the peak it consisted of rougly 600,00 devices and genereated a traffic of one terrabyte per second, which is a devastating amount. First it was only used against minecraft servers, but later it was also used to shut websites down during the presedential elections in the usa (wikipedia), thus influencing political events. 
+Analyzing malware and defense mechanisms are critical aspects in our technologized world. 
+\cite{BSI_Mirai}
+
+
+\subsection{Scope}
+This works concentrates on IoT-Devices excluding Smartphones and Industry IoT-Devies (IIoT-Devices).
+Malware Analysis survey : Static vs dynamic analysis. AI in static analysis.
+Relevant terms : IoC, 
+Relevant protagonists. 
+Defensive Survey : Classical defense mechanisms, problems (bad reporting and so on). Balance of defensive measures and performance of those devices.
+
+
+
+\subsection{Outline}
+In this work we ana
+
+
+\section{Common attack vectors overview}
+
+Before we dive into a survey of Malware analysis mechanisms and defense mechanisms, we look at common attack vectors. It is used to give the reader an overview of common attack vectors and not to be a full list. 
+The most common attack vector are weak credentials. Here either weak credentials are bruteforced or default credentials used. Many vencdors secured their devices with weak credentials. 
+
+
+
+
+\section{Survey of Malware Analysis Mechanisms}
+
+Malware analysis is a critical field in computer science, to make IoT-Devices safer, and also its very interesting. As the name implies malware analysis means the systematic and scientifically useful examination of malware. This section introduces relevant terminology, concepts, protagonists in the field and categorises forms of malware analysis. One can only defend against something, if its known what to defend against. 
+One of the most relevant terms in regard to Malware Analysis Mechanisms is Indicator of Compromise (IoC). IoC are factors, that lead to the conclusion, that a system was compromised. Those could be in the IoT context, but not only be, unusual data outflow, and so on. (Todo : go into detail)
+One way of detecting a compromised IoT device is to analyze the network traffic, with tools like wireshark. IoCs are often encoded as hashes, to uniquely identify them. 
+Also VirusTotal \cite{VirusTotal2026} is a backbone of Malware analysis, which is also found in \cite{statistically_dissection} \cite{CostinZaddach2018}. How it works? Why is it relevant? 
+\cite{CostinZaddach2018} states, that reports and posts from security companies are often unprecies, thus for this paper i will only use peer reviewed papers, when analyzing malware and malware analysis mechanisms. For statistics i also use different sources.
+What do we understand under malware family? Relevant definition 
+VirusTotal is also a relavant protaganist in the the IT-Security commuinity. It used multiple antivirus engines to detect malware from uploaded files. \cite{howvirustotal_works}.
+It provides timestamps like "first seen", that states when a malware is first seen. 
+
+Obfucscation can be a problem \cite{statistically_dissection}, which makes reverse engeneering hard. 
+Even programming jargon can be used, to detect malware (also cuss words are contained, 97\% of the malware samples contain cuzz words)
+
+
+
+Some malware can infiltrate most vulnerable devices within minutes to days, which is a really short period of time. 
+One host can be infected by multiple attackers \cite{statistically_dissection}.
+There are two main approaches to malware analysis, first there is the \textbf{static analysis}. For the static analysis the malware is not executed for the analysis and analyzed by the binary code or reverse engeneered. On the other hand there is the \textbf{dynamic anaylsis}, where the Malware is executed in a controlled and isolated setting, a so called sandbox system . The dynamic behavior is then analyzed via different monitoring tools, for example by monitoring the generated network traffic. 
+\cite{overview_malware_analysis}
+
+
+
+
+\subsection{Statistical Analysis}
+For statistical analysis the malware itself is analyzed. This means analysing the binaries, strings and so on. 
+
+\cite{overview_malware_analysis}
+
+\textbf{AI supported Malware Analysis}
+AI models can be trained with classifiers to detect classical malware patterns in programs relative reliable. For example the approach fromm \cite{overview_malware_analysis} generated a 98\% success rate.
+Pro and Cons of AI supported Malware Analysis.
+
+\textbf{Image Analysis}
+Malware is transformed into images -> Image AIs detect Malware 
+
+
+
+
+\subsection{Dynamic Analysis}
+For the dynamic analysis one can execute the Malware in a so called sandbox environment and observe the behavior of the binary in the system. 
+A sandbox environment is a controlled environment, where Malware can be executed on a system, that can be monitored and compromised without a problem. In this case the Malware is executed with the intention to observe the effects on the hardware. Multiple monitoring tools can be used for 
+
+\begin{enumerate}
+    \item Process activity monitoring: Inter-process communication with other processes 
+    \item File system monitoring : What attackers change in the file system?
+    \item Network activity monitoring : Using tools like Wireshark (hier Quelle einfügen) to monitor internet traffic. What internet traffic does the Malware generate? Who is it communicating to? 
+    \item System call/function call monitoring : Observe the function calls and arguments from the Malware and by that how it uses the operating system
+\end{enumerate}
+
+
+\section{Survey of Malware Defensive Mechanisms}
+%Todo : explain IDS and IPS 
+
+
+Text main : 
+In order to defend against Malware, there is a need to report on Malware and the vulnerabilities that are exploited. 
+One of the most relevant protaganists out there is Common Vulnerablities and Exposures (CVE), a publicly accessable website, that lists vulnerabilities and exposures. The self declared mission is to "Identify, define, and catalog publicly disclosed cybersecurity vulnerabilities." \cite{CVE2026}. Every vunlerability or exposure is mapped to a score ranging between 0.0 and 10.0, with 10.0 being the most harmful. The scoring system itself is independent from CVE, thus CVE acts a database for vulnerablilities  but does not grade the severness of the vulnerability \cite{CVE_SCORE}. 
+For vendors of IoT-Devices and owners of IoT-Devies the CVE-score can be an orientation of how urgent it is to act upon a discovered vulnerability, thus CVE has an influence on the whole sector.
+
+For IoT-defense there are two steps necessary. There are two sides to IoT-Defense, first of all there is the IoT-Malware detection, where Malware analysis plays a critical role, since one can only detect malware, if one understands typical behavior of malware. On the other hand there is malware defense. Defense can be preventive, or in other words the devices can be made more secure in order to make attacks harder. Also there is a reaction based side to IoT Malware defense, which means to remove Malware from infected devices. 
+
+
+
+categories of defensive mechanisms, categorised by attack type : 
+\begin{enumerate}
+    \item Physical attacks : For example jamming
+    \item Network attacks :
+    \item Software attacks :
+    \item Data attacks : 
+\end{enumerate}
+
+
+
+
+
+\cite{defensive_mechanisms}
+
+One source says, that many reports from the it security industry are not very reliable, because they rush to publish they reports and thus producing errors. \cite{
+}
+
+
+
+Easy measures : Just use secure credentials for IoT devices.
+
+
+
+\subsection{Responsibility}
+
+
+
+What is state of the art?  
+Detection is essential for defense.
+Explain relevant factors such as CVE and stuff
+Indicator of Compromise IoC
+Security companies often want to be the first to publish --> Bad quality report [1]?
+How did we learn from prior mistakes?
+Current IoT devices are poorly secured [1] 
+Verteidigungsmaßnahmen werden oft spät veröffentlicht.  
+erkläre was ids, ips, jyra list oder wie das heißt ist. 
+
+
+
+Reporting on vulnerabilities is a big part of defense mechanisms. 
+Bad reports -> its harder to defend 
+
+Indicator of Compromise
+
+defense is ass and slow. 
+Vendors dont even close the gaps sometimes
+privacy. It protects commercial applications used for home automation or smart homes.
+
+\subsection{Security vs Performance}
+As we already saw in the lecture: There is always a trade-off between increased security and efficiency as well as performance.
+I will only leave that in my report, if i have space to fill. Otherwise the audience already knows about this and thus there is no need to go into 
+
+
+\section{Backdoors}
+Backdoors are concsiscouly built in weak points in applications or system, that enable attackers or vendors, to bypass authentication and gain control over the system. 
+Since backdoors are used for malware the already known malware analysis techniques can be used for backdoors too. Also IoC can be used here too. But in comparison it becomes harder to defend against certain kind of backdoors, in comparison to classical malware. 
+
+The source identifies 3 different steps in the severnes levels for different kind of backdoors:
+LOW, MEDIUM and HIGH.
+The grading is based on the detection-difficulty, prevention-difficulty, defense-difficulty and the harm potential of the backdoor. 
+Several detection methods are also defined for the categories of backdoors. 
+
+\begin{enumerate}
+	\item \textbf{Crypto Backdoor}
+	\begin{itemize}
+		\item Encryption algorithms with built in weak points to evade encryption 
+		\item Attackers elevate the built in weak points to get 
+		\item Severity : High. Because an attacker can bypass encryption on the device and can potentially even gain access to encrypted files. Also it is harder to detect
+		\item  
+	\end{itemize}
+	
+	\item \textbf{System Backdoor}
+	\begin{itemize}
+		\item Hackers build and distribute vulnerable applications. Users unkwongly install a malicious software on their system.
+		\item Example : Trojans
+		\item Severity : LOW, because it can be easily avoided by only downloading trusted software from trusted websites. 
+		For example the resource lists in linux systems. 
+		\item Hidden functionality : Identify dangerous functions
+	\end{itemize}
+	
+	\item \textbf{Application Backdoor}
+	\begin{itemize}
+		\item Modify and redistribute (popular) legitimate applications
+		\item Severity : MEDIUM, because legitamate applications appear more trustworthy, but still using trusted distributors can easily solve this issue. 
+		\item Detection technique : Unintended network activiy --> Find out who listens 
+	\end{itemize}
+	
+	\item \textbf{Hardware Backdoor}
+	\begin{itemize}
+		\item consciously built in weakpoints or backdoors in hardware components
+		\item Enables unauthorized access on the device
+		\item Manipulation of security-critical parameters : This is a hard detection method, since one hist first to detect all security relevant parameters in the system. 
+	\end{itemize}
+\end{enumerate}
+
+I think hardware and crypto backdoors are quite interesting, since the users of the device do not have any way to prevent them.
+Also i would argue, that System and Application backdoors are classical malware cases, since they fit the description of malware, thus i will not cover them in the following part. 
+In comparison to other kind of malware Hardware and Crypto Backdoors can not be prevented, with the exception to not buy from vendors, that are known to build in such backdoors. 
+Also in the work heartbleed is called a backdoor, which is a contradiction to the primarily definition of backdoors. 
+Thus the defense against such backdoors is reactive. 
+
+
+
+\cite{backdoors}
+\section{Discussion: Challenges and Gaps}
+Promising approaches.
+  
+The response time from the it-security community is bad in the IoT field. Also 
+
+Oftentimes inaccuracies found in the reports
+
+
+How can AI help : Limits. 
+
+
+\cite{backdoors} I would argue that i do not agree with the definition of backdoors in this publication. This opens the never ending discussion of not well defined definition in scientific works. Every work can define their own 
+
+\section{Conclusion}
+Sharp and hopefully elegant conclusion about the topic.
+Keypoints : Static and dynamic analysis. Report problems make it harder to defend. 
+
+
+
+\section{Referenc}
+
+
+
+\printbibliography
+
+The template of this report was created by ChatGPT Version 5.3. I hereby ensure that no substantial work besides the template was created by ChatGPT or any other AI tool.
+\url{https://chatgpt.com/}
+
+\end{document}
